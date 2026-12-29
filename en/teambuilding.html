@@ -108,6 +108,11 @@
         .twinkle { animation: twinkle 2.4s ease-in-out infinite; transform-origin: center; }
         @keyframes twinkle { 0%,100% { opacity: 1; transform: scale(1) rotate(0deg); } 50% { opacity: 0.55; transform: scale(0.8) rotate(15deg); } }
         @media (prefers-reduced-motion: reduce) { .twinkle { animation: none; } }
+
+        /* Vidéo verticale du Pastry Challenge */
+        .video-phone { width: 240px; max-width: 70%; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 26px; border: 8px solid #513c21; overflow: hidden; background: #513c21; box-shadow: 0 12px 30px rgba(81,60,33,0.25); }
+        .video-phone video { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .video-legende { font-size: 13px; color: #6b6c70; text-align: center; margin: 10px 0 22px 0; }
     </style>
 
     <!-- Données structurées : service + FAQ -->
@@ -211,7 +216,7 @@
    "name": "How do you handle allergies?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Let me know about any allergies or special diets when you request a quote so I can adapt the recipe. However, the workshop takes place in an environment where gluten, eggs, milk, tree nuts and peanuts are handled: the complete absence of traces cannot be guaranteed."
+    "text": "The Pastry Challenge always contains eggs and milk (including cream). The cake also contains gluten, and some toppings contain peanuts or tree nuts: on request, I can make a gluten-free version and toppings without peanuts or tree nuts. Let me know about any allergies or special diets when you request a quote so I can adapt the recipe. However, the workshop takes place in an environment where gluten, eggs, milk, tree nuts and peanuts are handled: the complete absence of traces cannot be guaranteed."
    }
   },
   {
@@ -440,6 +445,7 @@
                             <span style="font-size: 13px; color: #513c21;"><strong>Included:</strong> a pastry chef to lead the workshop, ingredients, utensils, aprons, setup, cleanup, <strong>boxes so everyone can take their creation home</strong> and the recipe sent by email · Duration: 1.5 to 2 hours</span>
                             <div class="price-grid" style="margin:10px 0 6px 0;"><div style="display:flex; justify-content:space-between; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:12px !important; line-height:1.4 !important; text-transform:uppercase; letter-spacing:0.5px; color:#513c21; font-weight:700;"><span>Number of participants</span><span>Price per person</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">4 to 25 people</span><span style="font-size:16px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">$90</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">26 to 40 people</span><span style="font-size:16px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">$80</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">41 to 50 people</span><span style="font-size:16px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">$75</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">More than 50 people</span><span style="font-size:15px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">On quote</span></div></div>
                             <span style="font-size: 13px; color: #6b6c70;">Net price, no tax added. Travel included on the Island of Montreal.</span>
+                            <span style="display: block; font-size: 13px; color: #6b6c70; margin-top: 8px;"><strong>Allergens:</strong> the cake contains eggs and milk (including cream), as well as gluten. Some toppings contain peanuts or tree nuts. On request, I can make a gluten-free version and toppings without peanuts or tree nuts (traces are still possible). Please mention any allergies when you send your request.</span>
                         </div>
                     </div>
 
@@ -453,6 +459,10 @@
 
                 <!-- COLONNE DROITE (PHOTOS) -->
                 <div class="col-md-5" style="padding: 0 15px; margin-bottom: 30px;">
+                    <div class="video-phone">
+                        <video src="../images/pastry-challenge-en.mp4" poster="../images/pastry-challenge-video-en.webp" autoplay muted loop playsinline controls preload="metadata" aria-label="Video of a corporate Pastry Challenge in Montreal: cutting fruit, piping ganache and building the letter cake"></video>
+                    </div>
+                    <p class="video-legende">▶ The Pastry Challenge on video</p>
                     <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
                         
                         <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.06); border: 1px solid #f3e2c3; aspect-ratio: 1 / 1;">
@@ -820,7 +830,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>How do you handle allergies?</summary>
-                        <p>Let me know about any allergies or special diets when you request a quote: I adapt the recipe as much as possible. However, the workshop takes place in an environment where gluten, eggs, milk, tree nuts and peanuts are handled, so I cannot guarantee the complete absence of traces.</p>
+                        <p>The Pastry Challenge always contains eggs and milk (including cream). The cake also contains gluten, and some toppings contain peanuts or tree nuts: on request, I can make a gluten-free version and toppings without peanuts or tree nuts. Let me know about any allergies or special diets when you request a quote: I adapt the recipe as much as possible. However, the workshop takes place in an environment where gluten, eggs, milk, tree nuts and peanuts are handled, so I cannot guarantee the complete absence of traces.</p>
                     </details>
                     <details class="faq-item">
                         <summary>Do you hold a MAPAQ permit?</summary>

@@ -108,6 +108,11 @@
         .twinkle { animation: twinkle 2.4s ease-in-out infinite; transform-origin: center; }
         @keyframes twinkle { 0%,100% { opacity: 1; transform: scale(1) rotate(0deg); } 50% { opacity: 0.55; transform: scale(0.8) rotate(15deg); } }
         @media (prefers-reduced-motion: reduce) { .twinkle { animation: none; } }
+
+        /* Vidéo verticale du Pastry Challenge */
+        .video-phone { width: 240px; max-width: 70%; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 26px; border: 8px solid #513c21; overflow: hidden; background: #513c21; box-shadow: 0 12px 30px rgba(81,60,33,0.25); }
+        .video-phone video { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .video-legende { font-size: 13px; color: #6b6c70; text-align: center; margin: 10px 0 22px 0; }
     </style>
 
     <!-- Données structurées : service + FAQ -->
@@ -154,7 +159,7 @@
         { "@type": "Question", "name": "Les prix incluent-ils les taxes ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Les prix affichés sont des tarifs nets par participant : aucune taxe à ajouter. Le déplacement est inclus sur l'île de Montréal ; en dehors de l'île, des frais de déplacement s'ajoutent et sont indiqués dans la soumission." } },
         { "@type": "Question", "name": "Comment gérez-vous les allergies ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Indiquez-moi les allergies et régimes particuliers dès la demande de soumission afin que j'adapte la recette. L'atelier se déroule toutefois dans un environnement où sont manipulés gluten, œufs, lait, fruits à coque et arachides : l'absence totale de traces ne peut pas être garantie." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Le Pastry Challenge contient obligatoirement des œufs et du lait (dont de la crème). Le gâteau contient aussi du gluten, et certains décors des arachides ou des noix : sur demande, je prépare une version sans gluten et des décors sans arachides ni noix. Indiquez-moi les allergies et régimes particuliers dès la demande de soumission afin que j'adapte la recette. L'atelier se déroule toutefois dans un environnement où sont manipulés gluten, œufs, lait, fruits à coque et arachides : l'absence totale de traces ne peut pas être garantie." } },
         { "@type": "Question", "name": "Êtes-vous titulaire d'un permis du MAPAQ ?",
           "acceptedAnswer": { "@type": "Answer", "text": "Oui, je suis titulaire d'un permis de restaurateur du MAPAQ (ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec)." } },
         { "@type": "Question", "name": "Combien de temps à l'avance faut-il réserver ?",
@@ -369,6 +374,7 @@
                             <span style="font-size: 13px; color: #513c21;"><strong>Inclus :</strong> animation par une cheffe pâtissière, ingrédients, ustensiles, tabliers, installation, rangement, <strong>boîtes pour que chacun reparte avec sa création</strong> et recette envoyée par courriel · Durée : 1 h 30 à 2 h</span>
                             <div class="price-grid" style="margin:10px 0 6px 0;"><div style="display:flex; justify-content:space-between; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:12px !important; line-height:1.4 !important; text-transform:uppercase; letter-spacing:0.5px; color:#513c21; font-weight:700;"><span>Nombre de participants</span><span>Tarif par personne</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">4 à 25 personnes</span><span style="font-size:16px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">90 $</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">26 à 40 personnes</span><span style="font-size:16px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">80 $</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">41 à 50 personnes</span><span style="font-size:16px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">75 $</span></div><div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-bottom:1px solid #f3e2c3; font-size:15px !important; line-height:1.4 !important; color:#513c21;"><span style="font-size:15px !important;">Plus de 50 personnes</span><span style="font-size:15px !important; line-height:1.4 !important; font-weight:700; color:#513c21;">Sur soumission</span></div></div>
                             <span style="font-size: 13px; color: #6b6c70;">Tarif net, aucune taxe à ajouter. Déplacement inclus sur l'île de Montréal.</span>
+                            <span style="display: block; font-size: 13px; color: #6b6c70; margin-top: 8px;"><strong>Allergènes :</strong> le gâteau contient des œufs et du lait (dont de la crème), ainsi que du gluten. Certains décors contiennent des arachides ou des noix. Sur demande, je prépare une version sans gluten et des décors sans arachides ni noix (des traces restent possibles). Signalez toute allergie dès votre demande.</span>
                         </div>
                     </div>
 
@@ -382,6 +388,10 @@
 
                 <!-- COLONNE DROITE (PHOTOS) -->
                 <div class="col-md-5" style="padding: 0 15px; margin-bottom: 30px;">
+                    <div class="video-phone">
+                        <video src="images/pastry-challenge-fr.mp4" poster="images/pastry-challenge-video-fr.webp" autoplay muted loop playsinline controls preload="metadata" aria-label="Vidéo d'un Pastry Challenge en entreprise à Montréal : découpe des fruits, pochage de la ganache et gâteau en lettres"></video>
+                    </div>
+                    <p class="video-legende">▶ Le Pastry Challenge en vidéo</p>
                     <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
                         
                         <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.06); border: 1px solid #f3e2c3; aspect-ratio: 1 / 1;">
@@ -750,7 +760,7 @@
                     </details>
                     <details class="faq-item">
                         <summary>Comment gérez-vous les allergies ?</summary>
-                        <p>Indiquez-moi les allergies et régimes particuliers dès votre demande de soumission : j'adapte la recette autant que possible. L'atelier se déroule toutefois dans un environnement où sont manipulés gluten, œufs, lait, fruits à coque et arachides, je ne peux donc pas garantir l'absence totale de traces.</p>
+                        <p>Le Pastry Challenge contient obligatoirement des œufs et du lait (dont de la crème). Le gâteau contient aussi du gluten, et certains décors des arachides ou des noix : sur demande, je prépare une version sans gluten et des décors sans arachides ni noix. Indiquez-moi les allergies et régimes particuliers dès votre demande de soumission : j'adapte la recette autant que possible. L'atelier se déroule toutefois dans un environnement où sont manipulés gluten, œufs, lait, fruits à coque et arachides, je ne peux donc pas garantir l'absence totale de traces.</p>
                     </details>
                     <details class="faq-item">
                         <summary>Êtes-vous titulaire d'un permis du MAPAQ ?</summary>
