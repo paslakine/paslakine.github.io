@@ -102,26 +102,11 @@
         .reassure h3 { color: #fff; font-size: 18px; font-weight: 700; margin: 0 0 4px 0; }
         .reassure p { font-size: 14px; margin: 0; color: #f3e2c3; line-height: 1.4; }
         .reassure .col-md-3 { margin: 12px 0; }
+        .reassure .row { justify-content: center; }
+        @media (min-width: 992px) { .reassure .row > .col-md-3 { width: 20%; } }
         #fh5co-logo a { font-size: 16px !important; white-space: nowrap !important; }
         @media (max-width: 767px) {
                 }
-    </style>
-    <style>
-        .xmas-box { position: relative; overflow: hidden; background-color: #a3191f;
-            background-image: linear-gradient(90deg, rgba(0,0,0,0.55) 50%, transparent 50%), linear-gradient(rgba(0,0,0,0.55) 50%, transparent 50%);
-            background-size: 44px 44px; padding: 70px 0 60px 0; }
-        .xmas-garland { position: absolute; top: 0; left: 0; right: 0; height: 14px;
-            background: radial-gradient(circle at 12px 4px, #d9a545 5px, transparent 5.5px) 0 0 / 72px 14px repeat-x,
-                        radial-gradient(circle at 36px 7px, #f9f5f0 5px, transparent 5.5px) 0 0 / 72px 14px repeat-x,
-                        radial-gradient(circle at 60px 4px, #AAB89C 5px, transparent 5.5px) 0 0 / 72px 14px repeat-x; }
-        .xmas-garland::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: 2px solid rgba(243,226,195,0.5); }
-        .xmas-card { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; text-align: center;
-            border: 2px solid #a3191f; border-radius: 12px; padding: 35px 30px; background: #fffaf2; box-shadow: 0 10px 28px rgba(0,0,0,0.35); }
-        .xmas-tree { position: absolute; bottom: 20px; z-index: 1; opacity: 0.9; }
-        .xmas-tree.left { left: 4%; } .xmas-tree.right { right: 4%; }
-        .xmas-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 20px 0 5px 0; }
-        .xmas-chips span { background: #f4ead8; color: #2e4a36; border-radius: 20px; padding: 7px 16px; font-size: 14px; font-weight: 700; }
-        @media (max-width: 991px) { .xmas-tree { display: none; } .xmas-card { padding: 28px 18px; } }
     </style>
 
     <!-- Données structurées : entreprise (site officiel) + FAQ -->
@@ -345,6 +330,7 @@
                 <span>🍳 No kitchen needed for groups</span>
                 <span>🗣 French or English</span>
                 <span>✉️ Free quote within 24 hours</span>
+                <span>✔ Holder of a MAPAQ restaurant permit</span>
             </div>
         </div>
     </div>
@@ -374,7 +360,12 @@
                 <div class="col-md-3 col-sm-6 col-xs-12">
                     <div style="color: #d9a545; font-size: 24px; letter-spacing: 2px; margin-bottom: 6px;">★★★★★</div>
                     <h3>5.0 on Google</h3>
-                    <p>over 240 reviews</p>
+                    <p>over 270 reviews</p>
+                </div>
+                <div class="col-md-3 col-sm-6 col-xs-12">
+                    <div style="font-size: 26px; color: #d9a545; margin-bottom: 6px;">✔</div>
+                    <h3>Restaurant permit</h3>
+                    <p>Holder of a MAPAQ restaurant permit</p>
                 </div>
             </div>
         </div>
@@ -403,28 +394,124 @@
         </div>
     </section>
 
-    <section class="xmas-box">
-        <div class="xmas-tree left"><svg viewBox="0 0 80 110" width="80" height="110" aria-hidden="true"><text x="40" y="14" text-anchor="middle" font-size="16" fill="#d9a545">★</text><polygon points="40,18 60,48 20,48" fill="#2e4a36"/><polygon points="40,36 66,72 14,72" fill="#46644f"/><polygon points="40,56 72,96 8,96" fill="#2e4a36"/><rect x="34" y="96" width="12" height="12" fill="#6b4a2b"/><circle cx="32" cy="44" r="3" fill="#d9a545"/><circle cx="50" cy="64" r="3" fill="#fff"/><circle cx="28" cy="86" r="3" fill="#d9a545"/><circle cx="54" cy="88" r="3" fill="#fff"/></svg></div>
-        <div class="xmas-tree right"><svg viewBox="0 0 80 110" width="80" height="110" aria-hidden="true"><text x="40" y="14" text-anchor="middle" font-size="16" fill="#d9a545">★</text><polygon points="40,18 60,48 20,48" fill="#46644f"/><polygon points="40,36 66,72 14,72" fill="#2e4a36"/><polygon points="40,56 72,96 8,96" fill="#46644f"/><rect x="34" y="96" width="12" height="12" fill="#6b4a2b"/><circle cx="32" cy="44" r="3" fill="#d9a545"/><circle cx="50" cy="64" r="3" fill="#fff"/><circle cx="28" cy="86" r="3" fill="#d9a545"/><circle cx="54" cy="88" r="3" fill="#fff"/></svg></div>
-        <div class="container">
-            <div class="xmas-card">
-                <span style="font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: #a3191f; text-transform: uppercase;"><svg class="twinkle" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="display:inline-block; vertical-align:-0.12em;"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1 Z" fill="#d9a545"/><path d="M19.5 2.5 C19.8 4.4 20.6 5.2 22.5 5.5 C20.6 5.8 19.8 6.6 19.5 8.5 C19.2 6.6 18.4 5.8 16.5 5.5 C18.4 5.2 19.2 4.4 19.5 2.5 Z" fill="#f9f5f0" opacity="0.9"/></svg> New for the holidays <svg class="twinkle" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" style="display:inline-block; vertical-align:-0.12em;"><path d="M12 1 C12.8 8 16 11.2 23 12 C16 12.8 12.8 16 12 23 C11.2 16 8 12.8 1 12 C8 11.2 11.2 8 12 1 Z" fill="#d9a545"/><path d="M19.5 2.5 C19.8 4.4 20.6 5.2 22.5 5.5 C20.6 5.8 19.8 6.6 19.5 8.5 C19.2 6.6 18.4 5.8 16.5 5.5 C18.4 5.2 19.2 4.4 19.5 2.5 Z" fill="#f9f5f0" opacity="0.9"/></svg></span>
-                <h2 style="font-family: Georgia, serif; font-size: 30px; color: #a3191f; font-weight: 700; margin-top: 10px;">🎄 What about your corporate Christmas party?</h2>
-                <p style="font-size: 16px; color: #513c21; line-height: 1.7; margin-bottom: 0;">
-                    A festive, turnkey workshop to celebrate the end of the year together, at your office or in a partner venue.
-                </p>
-                <div class="xmas-chips">
-                    <span>🎄 The Puzzle Christmas Tree</span>
-                    <span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="display:inline-block; vertical-align:-0.15em;"><rect x="1" y="1" width="22" height="22" rx="6" fill="#7a1f2b"/><text x="12" y="17.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#d9a545">A</text></svg> Or the name of your choice</span>
-                    <span>🎁 From $75/person</span>
-                </div>
-                <p style="font-size: 13px; color: #2e4a36; margin: 12px 0 18px 0;">🍳 No kitchen needed: simple tables are enough.</p>
-                <a href="party-noel.html" style="background-color: #d9a545; border: 2px solid #d9a545; color: #513c21; padding: 14px 35px; font-size: 16px; font-weight: 700; border-radius: 4px; text-decoration: none; display: inline-block; box-shadow: 0 4px 14px rgba(0,0,0,0.25);">
-                    Discover the Christmas workshop <i class="icon-arrow-right"></i>
-                </a>
-            </div>
-        </div>
-    </section>
+<div class="container">
+<!-- ENCADRÉ SAISONNIER (version anglaise). data-du / data-au = mois-jour (inclus). Se répète chaque année.
+     Pour tester une date : ajoutez ?apercu=2027-03-01 à l'adresse de la page. -->
+<style>
+.saison{--fond:#8f1d3f;--accent:#ffd36b;--bouton-texte:#3a2412;position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;max-width:1000px;margin:32px auto;padding:44px 24px;border-radius:20px;background:var(--fond);color:#fff;text-align:center}
+.saison[hidden],.saison-rappel[hidden]{display:none}
+.s-merci{--fond:#7a3b12}
+.s-ete{--fond:#0f5c50}
+.s-noel{--fond:#15492f}
+.saison::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%3E%3Crect%20x%3D%2711%27%20y%3D%275%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffd36b%27%20transform%3D%27rotate%28101%2011%205%29%27%2F%3E%3Crect%20x%3D%2746%27%20y%3D%273%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ff8fa3%27%20transform%3D%27rotate%28137%2046%203%29%27%2F%3E%3Crect%20x%3D%2792%27%20y%3D%2712%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffffff%27%20transform%3D%27rotate%28149%2092%2012%29%27%2F%3E%3Crect%20x%3D%27134%27%20y%3D%2717%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%238fd6c4%27%20transform%3D%27rotate%2854%20134%2017%29%27%2F%3E%3Crect%20x%3D%27178%27%20y%3D%273%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffb37a%27%20transform%3D%27rotate%28111%20178%203%29%27%2F%3E%3Crect%20x%3D%2714%27%20y%3D%2743%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffd36b%27%20transform%3D%27rotate%2861%2014%2043%29%27%2F%3E%3Crect%20x%3D%2747%27%20y%3D%2758%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ff8fa3%27%20transform%3D%27rotate%28108%2047%2058%29%27%2F%3E%3Crect%20x%3D%2790%27%20y%3D%2759%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffffff%27%20transform%3D%27rotate%2831%2090%2059%29%27%2F%3E%3Crect%20x%3D%27140%27%20y%3D%2759%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%238fd6c4%27%20transform%3D%27rotate%2815%20140%2059%29%27%2F%3E%3Crect%20x%3D%27195%27%20y%3D%2759%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffb37a%27%20transform%3D%27rotate%28101%20195%2059%29%27%2F%3E%3Crect%20x%3D%272%27%20y%3D%2788%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffd36b%27%20transform%3D%27rotate%2811%202%2088%29%27%2F%3E%3Crect%20x%3D%2762%27%20y%3D%2785%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ff8fa3%27%20transform%3D%27rotate%2874%2062%2085%29%27%2F%3E%3Crect%20x%3D%27102%27%20y%3D%2785%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffffff%27%20transform%3D%27rotate%28138%20102%2085%29%27%2F%3E%3Crect%20x%3D%27136%27%20y%3D%2799%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%238fd6c4%27%20transform%3D%27rotate%2878%20136%2099%29%27%2F%3E%3Crect%20x%3D%27194%27%20y%3D%2786%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffb37a%27%20transform%3D%27rotate%2826%20194%2086%29%27%2F%3E%3Crect%20x%3D%2719%27%20y%3D%27139%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffd36b%27%20transform%3D%27rotate%28163%2019%20139%29%27%2F%3E%3Crect%20x%3D%2751%27%20y%3D%27132%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ff8fa3%27%20transform%3D%27rotate%2824%2051%20132%29%27%2F%3E%3Crect%20x%3D%27106%27%20y%3D%27123%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffffff%27%20transform%3D%27rotate%28144%20106%20123%29%27%2F%3E%3Crect%20x%3D%27134%27%20y%3D%27127%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%238fd6c4%27%20transform%3D%27rotate%28127%20134%20127%29%27%2F%3E%3Crect%20x%3D%27194%27%20y%3D%27134%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffb37a%27%20transform%3D%27rotate%2880%20194%20134%29%27%2F%3E%3Crect%20x%3D%2715%27%20y%3D%27179%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffd36b%27%20transform%3D%27rotate%28116%2015%20179%29%27%2F%3E%3Crect%20x%3D%2756%27%20y%3D%27170%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ff8fa3%27%20transform%3D%27rotate%2863%2056%20170%29%27%2F%3E%3Crect%20x%3D%2794%27%20y%3D%27168%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffffff%27%20transform%3D%27rotate%2820%2094%20168%29%27%2F%3E%3Crect%20x%3D%27151%27%20y%3D%27170%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%238fd6c4%27%20transform%3D%27rotate%28134%20151%20170%29%27%2F%3E%3Crect%20x%3D%27192%27%20y%3D%27171%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffb37a%27%20transform%3D%27rotate%28114%20192%20171%29%27%2F%3E%3Crect%20x%3D%2710%27%20y%3D%27203%27%20width%3D%275%27%20height%3D%2717%27%20rx%3D%272.5%27%20fill%3D%27%23ffd36b%27%20transform%3D%27rotate%2830%2010%20203%29%27%2F%3E%3C%2Fsvg%3E");-webkit-mask:linear-gradient(90deg,#000 0,transparent 21%,transparent 79%,#000 100%);mask:linear-gradient(90deg,#000 0,transparent 21%,transparent 79%,#000 100%);animation:saison-pluie 14s linear infinite}
+@keyframes saison-pluie{to{background-position:0 220px}}
+.saison p{margin:0 auto 14px;max-width:54ch;line-height:1.55;color:inherit}
+.saison .saison-sur{display:inline-block;margin-bottom:14px;padding:6px 16px;border:2px solid var(--accent);border-radius:99px;color:var(--accent);font-size:.9rem;font-weight:700}
+.saison h2{margin:0 auto 14px;max-width:20ch;color:#fff;font-size:clamp(1.9rem,5vw,3rem);line-height:1.1;text-wrap:balance}
+.saison .saison-prix{font-weight:700;color:var(--accent)}
+.saison .saison-bouton{display:inline-block;margin-top:8px;padding:15px 30px;border-radius:99px;background:var(--accent);color:var(--bouton-texte);font-weight:700;text-decoration:none;transition:transform .2s}
+.saison .saison-bouton:hover,.saison .saison-bouton:focus-visible{transform:translateY(-3px) rotate(-1deg)}
+.saison .saison-bouton:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.saison-rappel{max-width:1000px;margin:-12px auto 32px;padding:0 24px;text-align:center;line-height:1.5}
+.saison-rappel a{color:#15492f;font-weight:700}
+@media(max-width:700px){.saison{padding:76px 22px}.saison::before{-webkit-mask:linear-gradient(#000 25px,transparent 65px,transparent calc(100% - 65px),#000 calc(100% - 25px));mask:linear-gradient(#000 25px,transparent 65px,transparent calc(100% - 65px),#000 calc(100% - 25px));animation:none}}
+@media(prefers-reduced-motion:reduce){.saison::before{animation:none}.saison .saison-bouton{transition:none}}
+</style>
+
+<!-- New year: December 20 to February 14 -->
+<section class="saison s-annee" data-du="12-20" data-au="02-14" hidden>
+  <p class="saison-sur">A unique team building idea in Montreal</p>
+  <h2>New year, tighter team!</h2>
+  <p>Looking for an original team activity at the office? Let's kick off <span class="saison-annee">the year</span> with our hands in the ganache! I bring everything for your corporate pastry workshop, and everyone takes their creation home.</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="teambuilding.html">Discover pastry team building</a>
+</section>
+
+<!-- Employee appreciation: February 15 to March 31 -->
+<section class="saison s-merci" data-du="02-15" data-au="03-31" hidden>
+  <p class="saison-sur">An employee appreciation activity</p>
+  <h2>Say thank you to your team</h2>
+  <p>A thank-you is nice. A vanilla-and-chocolate thank-you is even better! Treat your employees to a pastry workshop at the office, with nothing to organize.</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="teambuilding.html">Treat my team</a>
+</section>
+
+<!-- Before summer: April 1 to June 30 -->
+<section class="saison s-ete" data-du="04-01" data-au="06-30" hidden>
+  <p class="saison-sur">A unique team activity in Montreal</p>
+  <h2>Celebrate your team before summer!</h2>
+  <p>Fresh fruit, piping bags and plenty of laughs: a pastry team building to bring your colleagues together before the holidays.</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="teambuilding.html">Discover the team activity</a>
+</section>
+
+<!-- Christmas, early booking: July 1 to August 14 -->
+<section class="saison s-noel" data-du="07-01" data-au="08-14" hidden>
+  <p class="saison-sur">An original corporate Christmas party idea</p>
+  <h2>Christmas in July? Yes, to pick your date!</h2>
+  <p>December dates go fast. Start planning your office Christmas activity now: with the Pastry Challenge, your colleagues team up in brigades to create a giant cake spelling out your company name.</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="party-noel.html">Discover the Christmas party</a>
+</section>
+
+<!-- Year end: August 15 to September 30 -->
+<section class="saison s-noel" data-du="08-15" data-au="09-30" hidden>
+  <p class="saison-sur">Corporate Christmas party ideas in Montreal</p>
+  <h2>Get a head start on your team's year-end party!</h2>
+  <p>The best December dates are booked now. Give your colleagues an original Christmas activity at the office: the Pastry Challenge, a giant cake spelling out your company name.</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="party-noel.html">Discover the Christmas party</a>
+</section>
+
+<!-- Christmas: October 1 to December 19 -->
+<section class="saison s-noel" data-du="10-01" data-au="12-19" hidden>
+  <p class="saison-sur">An original corporate Christmas party idea</p>
+  <h2>This year, your Christmas party is a team effort!</h2>
+  <p>Looking for an original Christmas activity at the office? Say hello to the Pastry Challenge: ganache, fruit, decorations and lots of laughs as you create a giant cake spelling out your company name together. I bring everything to your office!</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="party-noel.html">Discover the Christmas party</a>
+</section>
+
+<!-- Default, if the script does not run -->
+<section class="saison s-annee" data-defaut>
+  <p class="saison-sur">Pastry team building in Montreal</p>
+  <h2>Your team, one cake, lots of laughs</h2>
+  <p>I bring everything to your office, your colleagues create together and everyone takes their creation home.</p>
+  <p class="saison-prix">$75 to $90 per person, depending on group size</p>
+  <a class="saison-bouton" href="teambuilding.html">Discover pastry team building</a>
+</section>
+
+<!-- Little Christmas reminder, under the main box: June 1 to June 30 -->
+<p class="saison-rappel" data-periodes="06-01/06-30" hidden>🎄 Already thinking about your Christmas party? <a href="party-noel.html">Discover the Christmas activity for your team</a></p>
+
+<script>
+(function () {
+  var m = /[?&]apercu=(\d{4})-(\d{2})-(\d{2})/.exec(location.search);
+  var d = m ? new Date(+m[1], +m[2] - 1, +m[3]) : new Date();
+  var jour = ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  function dans(du, au) { return du <= au ? (jour >= du && jour <= au) : (jour >= du || jour <= au); }
+  var blocs = document.querySelectorAll('.saison[data-du]'), actif = null;
+  for (var i = 0; i < blocs.length; i++)
+    if (!actif && dans(blocs[i].getAttribute('data-du'), blocs[i].getAttribute('data-au'))) actif = blocs[i];
+  if (actif) {
+    actif.hidden = false;
+    document.querySelector('.saison[data-defaut]').hidden = true;
+    var a = actif.querySelector('.saison-annee');
+    if (a) a.textContent = d.getFullYear() + (d.getMonth() === 11 ? 1 : 0);
+  }
+  // On the Team building page itself, the button leads to the contact form.
+  if (/teambuilding/.test(location.pathname)) {
+    var liens = document.querySelectorAll('.saison-bouton[href*="teambuilding"]');
+    for (var j = 0; j < liens.length; j++) {
+      liens[j].setAttribute('href', liens[j].getAttribute('href').replace('teambuilding', 'contact'));
+      liens[j].textContent = 'Get my free quote';
+    }
+  }
+  var r = document.querySelector('.saison-rappel');
+  if (r) r.hidden = !r.getAttribute('data-periodes').split(' ').some(function (p) { p = p.split('/'); return dans(p[0], p[1]); });
+})();
+</script>
+</div>
 
 
     <!-- ========================================== -->
@@ -584,6 +671,7 @@
                             </a>
                         </li>
                     </ul>
+                    <p class="footer-permis" style="margin: 15px 0 0 0; font-size: 13px; color: rgba(255,255,255,0.7);">✔ Holder of a MAPAQ restaurant permit</p>
                     <p class="footer-legal" style="margin: 15px 0 0 0; font-size: 13px;">
                         <a href="conditions-generales.html">Terms and conditions</a> ·
                         <a href="politique-confidentialite.html">Privacy policy</a> ·
